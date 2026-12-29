@@ -21,11 +21,26 @@
 | **UI/UX Design for Websites & Mobile Apps** — screens, style guides, flows | [Shopora e-commerce UI/UX concept](https://github.com/saadsheikh1068/ui-ux-design-shopora) | [Guru portfolio](https://www.guru.com/portfolio/shopora-fashion-e-commerce-ui-ux-design-mobile-app-web-concept-/1493030) |
 | **2D Drafting & 3D Modeling** — floor plans, technical drawings, product models | [2D floor plan + 3D chair model](https://github.com/saadsheikh1068/2d-drafting-3d-modeling-sample) | [Guru portfolio](https://www.guru.com/portfolio/2d-floor-plan-3d-chair-model-sample-drafting-modeling/1493032) |
 
-> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project.
+## AI services
+
+| Service | Sample Project | Hire on Guru |
+|---|---|---|
+| **AI Chatbot Development & Messaging Apps** — website/messaging chatbots, lead capture, human handoff | [AI chatbot demo: support & lead capture](https://github.com/saadsheikh1068/ai-chatbot-development-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI & Workflow Automation Services** — lead scoring, CRM updates, follow-up drafts | [Lead automation workflow demo](https://github.com/saadsheikh1068/ai-workflow-automation-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **ChatGPT & OpenAI API Integration** — AI features for websites and apps, secure server setup | [AI assistant integration demo](https://github.com/saadsheikh1068/chatgpt-api-integration-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Content & SEO Blog Writing** — human-edited articles and product descriptions | [Content writing sample pack](https://github.com/saadsheikh1068/ai-content-writing-samples) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Image & Product Photo Editing** — backgrounds, lifestyle compositions, ad visuals | [Product image sample set](https://github.com/saadsheikh1068/ai-image-product-photo-samples) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Voiceover, Transcription, Subtitles** — scripts, transcripts, SRT/VTT subtitle files | [Voiceover & subtitle sample pack](https://github.com/saadsheikh1068/ai-voiceover-transcription-subtitles) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Document & OCR Data Extraction** — invoices and forms to clean Excel/CSV | [OCR pipeline demo to Excel](https://github.com/saadsheikh1068/ai-document-ocr-extraction) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Prompt Engineering & AI Consulting** — prompt libraries, AI use-case audits, roadmaps | [Prompt library & audit sample pack](https://github.com/saadsheikh1068/prompt-engineering-ai-consulting) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Social Media Content Creation** — 30-day calendars, post designs, captions | [30-day content pack sample](https://github.com/saadsheikh1068/ai-social-media-content-pack) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **AI Data Analysis & Dashboards** — KPIs, charts, insights reports from your data | [Sales dashboard & insights demo](https://github.com/saadsheikh1068/ai-data-analysis-dashboard) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+
+> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project. All 19 services are live on my Guru profile, each with its sample portfolio attached.
 
 ## Tech & tools
 
-`WordPress` `WooCommerce` `PHP` `JavaScript` `HTML/CSS` `Python` `BeautifulSoup` `React Native / Expo` `Figma` `Elementor` `Meta Ads Manager` `SEO` `Video Editing`
+`WordPress` `WooCommerce` `PHP` `JavaScript` `HTML/CSS` `Python` `BeautifulSoup` `React Native / Expo` `Figma` `Elementor` `Meta Ads Manager` `SEO` `Video Editing` `ChatGPT / OpenAI API` `AI Chatbots` `Workflow Automation` `n8n` `Prompt Engineering` `OCR` `Pandas`
 
 ## How I work
 
