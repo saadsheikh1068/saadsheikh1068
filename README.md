@@ -36,11 +36,33 @@
 | **AI Social Media Content Creation** — 30-day calendars, post designs, captions | [30-day content pack sample](https://github.com/saadsheikh1068/ai-social-media-content-pack) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
 | **AI Data Analysis & Dashboards** — KPIs, charts, insights reports from your data | [Sales dashboard & insights demo](https://github.com/saadsheikh1068/ai-data-analysis-dashboard) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
 
-> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project. All 19 services are live on my Guru profile, each with its sample portfolio attached.
+## E-commerce & marketing services
+
+| Service | Sample Project | Hire on Guru |
+|---|---|---|
+| **Shopify Store Development** — store setup, theme customisation, product pages | [Aroma & Oak Shopify store demo](https://github.com/saadsheikh1068/shopify-store-development-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Landing Page Design & Development** — lead-gen, product launch and webinar pages | [Landing page design samples](https://github.com/saadsheikh1068/landing-page-design-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Google Ads PPC Management** — campaign structure, keywords, ad copy, reporting | [Google Ads concept campaign](https://github.com/saadsheikh1068/google-ads-ppc-campaign) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Local SEO & Google Business Profile** — local audits, citations, review templates | [Local SEO audit sample](https://github.com/saadsheikh1068/local-seo-gbp-optimization) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Lifecycle & Retention Marketing** — welcome, cart, post-purchase and win-back flows | [Lifecycle marketing flow pack](https://github.com/saadsheikh1068/lifecycle-marketing-automation) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Website Speed & Maintenance** — Core Web Vitals audits, optimisation, monthly care | [Speed audit & maintenance sample](https://github.com/saadsheikh1068/website-speed-maintenance) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+
+## Development & operations services
+
+| Service | Sample Project | Hire on Guru |
+|---|---|---|
+| **API Development & Integration** — REST APIs, webhooks, CRM sync | [REST API & webhook demo](https://github.com/saadsheikh1068/api-development-integration-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Figma to Website Development** — pixel-faithful, responsive builds from designs | [Figma-to-website build sample](https://github.com/saadsheikh1068/figma-to-website-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **WordPress Bug Fix & Migration** — troubleshooting, safe moves, rollback plans | [Bug-fix & migration playbook](https://github.com/saadsheikh1068/wordpress-bug-fix-migration) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **CRM Setup & Automation** — pipelines, automation rules, clean imports | [CRM setup blueprint](https://github.com/saadsheikh1068/crm-setup-automation-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Excel & Google Sheets Automation** — dashboards, formulas, Apps Script | [Sheets dashboard & automation sample](https://github.com/saadsheikh1068/excel-sheets-automation) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Software QA Testing** — test plans, cases, bug reports, regression checklists | [Manual QA sample pack](https://github.com/saadsheikh1068/software-qa-testing-samples) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+
+> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project. All 31 services are live on my Guru profile, each with its sample portfolio attached.
 
 ## Tech & tools
 
-`WordPress` `WooCommerce` `PHP` `JavaScript` `HTML/CSS` `Python` `BeautifulSoup` `React Native / Expo` `Figma` `Elementor` `Meta Ads Manager` `SEO` `Video Editing` `ChatGPT / OpenAI API` `AI Chatbots` `Workflow Automation` `n8n` `Prompt Engineering` `OCR` `Pandas`
+`WordPress` `WooCommerce` `Shopify` `PHP` `JavaScript` `HTML/CSS` `Python` `BeautifulSoup` `React Native / Expo` `Figma` `Elementor` `Meta Ads Manager` `Google Ads` `SEO` `Local SEO` `Video Editing` `ChatGPT / OpenAI API` `AI Chatbots` `Workflow Automation` `n8n` `Prompt Engineering` `OCR` `Pandas` `REST APIs` `CRM` `Excel / Google Sheets` `QA Testing`
 
 ## How I work
 
