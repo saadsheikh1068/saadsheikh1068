@@ -58,7 +58,18 @@
 | **Excel & Google Sheets Automation** — dashboards, formulas, Apps Script | [Sheets dashboard & automation sample](https://github.com/saadsheikh1068/excel-sheets-automation) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
 | **Software QA Testing** — test plans, cases, bug reports, regression checklists | [Manual QA sample pack](https://github.com/saadsheikh1068/software-qa-testing-samples) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
 
-> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project. All 31 services are live on my Guru profile, each with its sample portfolio attached.
+## Specialist services
+
+| Service | Sample Project | Hire on Guru |
+|---|---|---|
+| **AI Agent Development** — guardrailed agents, tool connections, human approval gates | [Guardrailed AI agent demo](https://github.com/saadsheikh1068/ai-agent-development-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **SaaS MVP Development** — clickable dashboards, billing pages, production roadmap | [TaskHarbor SaaS MVP demo](https://github.com/saadsheikh1068/saas-mvp-development-demo) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Database Design & Development** — ERDs, normalized schemas, report queries | [Clinic database design pack](https://github.com/saadsheikh1068/database-design-development) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Technical Writing & Documentation** — API references, user guides, style guides | [Product docs pack sample](https://github.com/saadsheikh1068/technical-writing-documentation) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **E-commerce Product Listing** — Amazon/eBay titles, bullets, keyword worksheets | [Product listing pack sample](https://github.com/saadsheikh1068/ecommerce-product-listing-samples) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+| **Website Security Audit** — defensive, owner-authorised configuration reviews | [Security audit report sample](https://github.com/saadsheikh1068/website-security-audit-sample) | [Guru services](https://www.guru.com/freelancers/saad-solutions) |
+
+> Every project above is an honestly labelled **sample/concept project** built to demonstrate the service — fictional brands and demo data, no invented clients or results. What you see is exactly the quality and process you get on a real project. All 37 services are live on my Guru profile, each with its sample portfolio attached.
 
 ## Tech & tools
 
